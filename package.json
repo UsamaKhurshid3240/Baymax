@@ -36,7 +36,7 @@
     "react-otp-input": "^1.0.1",
     "react-pin-input": "^0.9.3",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "^2.1.8",
+    "react-scripts": "^5.0.1",
     "react-toastify": "^5.5.0",
     "react-verification-code-input": "^1.2.3",
     "rm": "^0.1.8",
