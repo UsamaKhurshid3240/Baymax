@@ -36,15 +36,15 @@
     "react-otp-input": "^1.0.1",
     "react-pin-input": "^0.9.3",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "^2.1.8",
+    "react-scripts": "^5.0.1",
     "react-toastify": "^5.5.0",
     "react-verification-code-input": "^1.2.3",
     "rm": "^0.1.8",
     "rm-rf": "^2.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
